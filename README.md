@@ -28,7 +28,7 @@ Which transportation mode (truck, rail, air) should an Indianapolis logistics co
 | **Source** | [2022 Commodity Flow Survey Public Use Microdata Sample (CFS PUMS)](https://www.census.gov/data/datasets/2022/econ/cfs/historical-datasets.html), U.S. Census Bureau and Bureau of Transportation Statistics. Released January 2026. |
 | **Unit of analysis** | One row = one sampled shipment |
 | **Full file size** | 37,576,546 shipment records nationally (per the [PUMS User's Guide](https://www2.census.gov/programs-surveys/cfs/datasets/2022/cfs_2022_pums_users_guide.pdf)) |
-| **Subset used** | Shipments originating in the Indianapolis-Carmel-Muncie CFS Area (`ORIG_CFS_AREA = 18-294`): *TBD rows* |
+| **Subset used** | Shipments originating in the Indianapolis-Carmel-Muncie CFS Area (`ORIG_CFS_AREA = 18-294`): **569,727 sampled shipments** (no rows dropped during cleaning) |
 | **Time period** | Calendar year 2022 (single snapshot; the file has no date/month field) |
 | **Key fields** | origin/destination area, commodity (SCTG), mode, value ($), weight (lb), great-circle distance (mi), temperature-controlled flag, export flag, hazmat flag, weighting factor |
 
@@ -44,14 +44,24 @@ Question → Data → Cleaning (pandas/NumPy) → Analysis (SQL + pandas) → St
 
 | Step | What I did | Where |
 |---|---|---|
-| Load & filter | *TBD* | `notebooks/01_load_and_filter.ipynb` |
-| Profile | *TBD* | `notebooks/02_profiling.ipynb` |
-| Clean | *TBD* | `notebooks/03_cleaning.ipynb` |
-| SQL analysis | *TBD* | `sql/` |
-| Statistics | *TBD* | `notebooks/04_statistics.ipynb` |
+| Load & filter | Read the 37.6M-row national file in 1M-row chunks (to fit 6 GB RAM) and kept Indianapolis-origin shipments | `notebooks/01_load_and_filter.ipynb` |
+| Profile | Checked missing values, hidden missing codes, distributions (strong right skew) and outliers; investigated extreme rows before deciding anything | `notebooks/02_profiling.ipynb` |
+| Clean | Decoded mode and commodity codes, added short tons, flagged one suspect row; four documented decisions (below) | `notebooks/03_cleaning.ipynb` |
+| Load to MySQL | Loaded cleaned data and an SCTG lookup table with pandas `to_sql`; row counts reconciled (569,727 and 51) | `notebooks/04_load_to_mysql.ipynb` |
+| SQL analysis | Weighted totals by mode, commodity and temperature control | `sql/` |
+| Statistics | *TBD* | `notebooks/05_statistics.ipynb` |
 | Dashboard | *TBD* | `dashboard/` |
 
-**A note on weights:** each PUMS record represents many real shipments. All totals are weighted, e.g. total value = Σ(`WGT_FACTOR` × `SHIPMT_VALUE`), following the method in the User's Guide.
+**A note on weights:** each PUMS record represents many real shipments. All totals are weighted, e.g. total value = Σ(`WGT_FACTOR` × `SHIPMT_VALUE`), following the method in the User's Guide. Tons are US short tons (2,000 lb).
+
+### Cleaning decisions
+
+| # | Issue | Decision | Why |
+|---|---|---|---|
+| 1 | Rare modes: truck+water, other single, other multiple (63 rows) | Grouped as "Other" | Too few rows to support any mode-level conclusion |
+| 2 | Unknown mode, code 30 (21,052 rows, 3.7% of rows) | Kept as "Unknown" | Dropping would understate total freight and could distort mode shares; mode results are therefore lower bounds |
+| 3 | One rail cereal-grain shipment at ~$36/ton, about 6–7× below comparable grain rows | Kept and flagged (`FLAG_SUSPECT`) | No evidence of error; deleting data because it looks odd is not defensible |
+| 4 | Aggregated commodity code 10-14 (60 rows) | Kept, labelled "Aggregate of SCTG codes 10-14" | Preserves complete totals; no fully suppressed commodity codes (00) in the Indy data |
 
 ---
 
@@ -79,6 +89,7 @@ Question → Data → Cleaning (pandas/NumPy) → Analysis (SQL + pandas) → St
 - **Single year, no seasonality.** The 2022 PUMS has no month or quarter field.
 - **Privacy protections.** Census added noise to shipment value and weight, capped values at $30,000,000, and collapsed some origins and commodities to protect respondents. PUMS-based totals may differ from official published CFS estimates.
 - **Sample, not census.** The PUMS is a sample of usable shipments, so results depend on correct use of `WGT_FACTOR`.
+- **Mode coding.** Express packages are coded as "Parcel, USPS or courier", not "Air", and freight passing *through* the Indianapolis FedEx hub is not Indy-origin, so air's share reflects dedicated air freight booked by Indy businesses only.
 - **Origin-based.** Only shipments that *start* at Indy establishments are covered, not freight passing through.
 - *Additional limitations found during cleaning: TBD*
 
@@ -88,7 +99,8 @@ Question → Data → Cleaning (pandas/NumPy) → Analysis (SQL + pandas) → St
 
 1. Download [`cfs_2022_pums.zip`](https://www2.census.gov/programs-surveys/cfs/datasets/2022/cfs_2022_pums.zip) and the [data dictionary](https://www2.census.gov/programs-surveys/cfs/datasets/2022/cfs_2022_pums_data_dictionary.xlsx) into `data/raw/`.
 2. Create the environment: `python -m venv .venv`, activate it, then `pip install -r requirements.txt`.
-3. Run the notebooks in order (`01_` → `04_`).
+3. Create a MySQL database named `indy_freight`.
+4. Run the notebooks in order (`01_` → `04_`), then the queries in `sql/`.
 
 ---
 
