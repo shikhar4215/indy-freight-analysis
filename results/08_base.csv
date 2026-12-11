@@ -1,0 +1,276 @@
+mode,commodity,temp_control,sample_rows,est_shipments,total_value_usd,total_tons
+Air,"Articles of base metal",N,193,57234.29999999998,7892642.600000003,435.15740000000034
+Air,"Base metal in primary or semi-finished forms and in finished basic shapes",N,3,121.8,36250.4,14.248899999999999
+Air,"Electronic and other electrical equipment and components, and office equipment",N,175,24023.600000000006,172785490.89999995,1667.9055499999993
+Air,"Furniture, mattresses and mattress supports, lamps, lighting fittings, and illuminated signs",N,2,636.1,12303.1,0.35425
+Air,Machinery,N,59,68670.60000000002,14377355.4,733.5956000000001
+Air,"Milled grain products and preparations, and bakery products",Y,1,17.6,440.00000000000006,0.0176
+Air,"Miscellaneous manufactured products",N,57,25044.300000000007,13446159.600000001,686.6785000000001
+Air,"Mixed freight",N,7,204941.00000000003,4600537.4,352.21495000000004
+Air,"Motorized and other vehicles (includes parts)",N,47,47096.8,9794978.7,660.2796
+Air,"Non-metallic mineral products",N,11536,707553.3000000027,43158190.099999994,3998.403749999962
+Air,"Other chemical products and preparations, not elsewhere classified",N,4,948.8,21946.1,0.5097
+Air,"Other prepared foodstuffs and fats and oils",N,1,15.4,53622.8,3.9809
+Air,"Paper or paperboard articles",N,6,107.19999999999999,8558.800000000001,0.3674
+Air,"Pharmaceutical products",N,51,208821.00000000003,23334317.999999996,328.7321
+Air,"Pharmaceutical products",Y,28,75193.4,10886865.700000001,73.1187
+Air,"Plastics and rubber",N,15,290.09999999999997,330915.1,6.461249999999999
+Air,"Precision instruments and apparatus",N,27,4134.900000000001,2168598.5,13.9431
+Air,"Precision instruments and apparatus",Y,1,394.2,5124.599999999999,1.1826
+Air,"Printed products",N,185,3402.300000000001,354108.8,32.96144999999999
+Air,"Pulp, newsprint, paper, and paperboard",N,1,49.7,13568.1,4.0754
+Air,"Textiles, leather, and articles of textiles or leather",N,83,467337.1000000004,18364599.99999999,531.7746500000002
+"Company-owned truck","Aggregate of SCTG codes 10-14",N,1,179.8,7359034.2,1648.2266
+"Company-owned truck","Agricultural products (excludes animal feed, cereal grains, and forage products)",N,361,6147.699999999999,82984353.8,149210.79169999997
+"Company-owned truck","Agricultural products (excludes animal feed, cereal grains, and forage products)",Y,1453,52149.89999999994,73315506.90000005,17328.32555
+"Company-owned truck","Alcoholic beverages",Y,34938,3408804.1000000285,2070970216.300008,485109.3230500064
+"Company-owned truck","Animal feed, eggs, honey, and other products of animal origin",N,402,29832.799999999977,59882726.300000034,92697.22055000001
+"Company-owned truck","Animal feed, eggs, honey, and other products of animal origin",Y,288,10341.2,21240946.49999999,5094.8535
+"Company-owned truck","Articles of base metal",N,865,144465.50000000003,1036903462.0999995,179074.2585999999
+"Company-owned truck","Base metal in primary or semi-finished forms and in finished basic shapes",N,1775,177871.09999999992,1606465885.4999983,1049746.1917
+"Company-owned truck","Basic chemicals",N,2661,1370036.899999998,463474847.80000097,2614037.497000005
+"Company-owned truck","Basic chemicals",Y,162,227007.3,42663711,481977.67824999994
+"Company-owned truck","Cereal grains (includes seed)",N,285,36211.80000000002,156000360,407384.6281999998
+"Company-owned truck","Cereal grains (includes seed)",Y,30,1078.3000000000002,339978.80000000005,234.53730000000002
+"Company-owned truck","Electronic and other electrical equipment and components, and office equipment",N,1186,4724239.299999998,1520294662.8000004,104623.59454999983
+"Company-owned truck","Electronic and other electrical equipment and components, and office equipment",Y,11,175.70000000000002,165252.8,2942
+"Company-owned truck",Fertilizers,N,420,85368.40000000007,388385599.3000001,548125.1669
+"Company-owned truck","Fuel oils",N,236,44574.799999999996,102075929.39999998,88615.1612
+"Company-owned truck","Fuel oils",Y,2,235.7,55172.7,33.3238
+"Company-owned truck","Furniture, mattresses and mattress supports, lamps, lighting fittings, and illuminated signs",N,151,388756.6999999998,85091643.60000002,11081.523049999998
+"Company-owned truck","Gasoline and aviation turbine fuel",N,92,17559.700000000004,16286158.299999995,13940.7103
+"Company-owned truck","Gravel and crushed stone (excludes dolomite and slate)",N,66,18905.000000000004,3920178.4999999995,294708.3041999999
+"Company-owned truck",Machinery,N,1630,2665101.6000000057,1658924018.899999,166294.67784999998
+"Company-owned truck","Meat, poultry, fish, seafood, and their preparations",N,1,36.9,3690,0.35055
+"Company-owned truck","Meat, poultry, fish, seafood, and their preparations",Y,3524,210595.9000000001,1352044952.8000002,291919.9312999994
+"Company-owned truck","Milled grain products and preparations, and bakery products",N,2,71.69999999999999,5523.799999999999,0.5022
+"Company-owned truck","Milled grain products and preparations, and bakery products",Y,4878,1214270.3999999978,503934929.1000011,100206.2284999998
+"Company-owned truck","Miscellaneous manufactured products",N,1524,10477982.299999999,1090657145.800001,154917.8711000002
+"Company-owned truck","Mixed freight",N,16000,9706194.400000133,3607680856.299991,1444017.795700005
+"Company-owned truck","Mixed freight",Y,1914,261969.70000000004,1290517966.2000003,469575.8097000004
+"Company-owned truck","Motorized and other vehicles (includes parts)",N,1225,3814660.9000000022,787887674.1999992,50465.716400000034
+"Company-owned truck","Non-metallic mineral products",N,2947,157905.20000000056,164008011.60000002,409331.78354999964
+"Company-owned truck","Non-metallic mineral products",Y,416,6683.100000000005,5613724.500000001,86213.52405000002
+"Company-owned truck","Other chemical products and preparations, not elsewhere classified",N,1017,6860124.600000002,451423035.5,85313.29470000009
+"Company-owned truck","Other chemical products and preparations, not elsewhere classified",Y,266,9301,5357884.900000001,1416.9467500000005
+"Company-owned truck","Other coal and petroleum products, not elsewhere classified",N,655,463594.5,191834885.49999967,202905.29515000014
+"Company-owned truck","Other coal and petroleum products, not elsewhere classified",Y,175,73222.90000000004,31788948.200000003,36774.90775000001
+"Company-owned truck","Other non-metallic minerals, not elsewhere classified",N,333,17470.400000000012,51412997.00000001,102452.51140000012
+"Company-owned truck","Other prepared foodstuffs and fats and oils",N,423,106308.1999999999,126194023.59999993,125418.0732499999
+"Company-owned truck","Other prepared foodstuffs and fats and oils",Y,10332,867066.7999999935,1897977569.3999903,1350270.9650999939
+"Company-owned truck","Paper or paperboard articles",N,4204,449387.7000000002,1340567174.6999996,647156.2513499985
+"Company-owned truck","Pharmaceutical products",N,631,7571366.400000011,405783161.2999995,43733.5297
+"Company-owned truck","Pharmaceutical products",Y,1,36.4,400.4,0.0182
+"Company-owned truck","Plastics and rubber",N,2707,286740.1000000001,578885181.9000003,90713.72220000032
+"Company-owned truck","Plastics and rubber",Y,33,642.1,68962.40000000001,6.090600000000002
+"Company-owned truck","Precision instruments and apparatus",N,101,205605.5,120266630.70000003,5484.434050000002
+"Company-owned truck","Printed products",N,190,2983776.1,455138075.1,150705.72449999995
+"Company-owned truck","Pulp, newsprint, paper, and paperboard",N,128,13014.800000000003,7985875.999999997,2084.7098499999993
+"Company-owned truck","Textiles, leather, and articles of textiles or leather",N,931,35082853.60000008,2538218509.100001,145028.93605000008
+"Company-owned truck","Tobacco products",N,87,31180.500000000015,108297550.29999998,11864.776950000003
+"Company-owned truck","Transportation equipment, not elsewhere classified",N,12,2726.3999999999996,173754238.2,117.60445
+"Company-owned truck","Waste and scrap",N,188,14122.699999999997,124436803.59999996,223655.51745
+"Company-owned truck","Wood products",N,1229,83584.39999999995,284550007.1000002,315151.0607999998
+"Customer pick-up","Aggregate of SCTG codes 10-14",N,57,2424.7999999999997,717851.9999999999,56480.883449999994
+"Customer pick-up","Alcoholic beverages",Y,5,414.40000000000003,3468646.6,1529.7937499999998
+"Customer pick-up","Animal feed, eggs, honey, and other products of animal origin",N,50,3022.5999999999995,347577479.4,47888.8917
+"Customer pick-up","Animal feed, eggs, honey, and other products of animal origin",Y,3,517.1,2103399.2,7725.5626
+"Customer pick-up","Articles of base metal",N,503,88226.69999999997,197433391.30000016,38419.49244999999
+"Customer pick-up","Base metal in primary or semi-finished forms and in finished basic shapes",N,674,53157.600000000006,710272253.4999998,382817.60275
+"Customer pick-up","Basic chemicals",N,169,196474.59999999998,79872530.10000001,149849.95159999994
+"Customer pick-up","Basic chemicals",Y,8,6250.299999999999,529260.3,1646.1300499999998
+"Customer pick-up","Cereal grains (includes seed)",N,4,68.69999999999999,454521.7,1658.24335
+"Customer pick-up","Electronic and other electrical equipment and components, and office equipment",N,1112,204100.49999999936,647157788.9999996,26916.90620000001
+"Customer pick-up",Fertilizers,N,105,20444.199999999993,162071787.19999996,304025.9226999999
+"Customer pick-up","Fuel oils",N,23,2274.9000000000005,860247.3,646.6262000000002
+"Customer pick-up","Furniture, mattresses and mattress supports, lamps, lighting fittings, and illuminated signs",N,52,24605.8,456700689.7000001,99110.85785
+"Customer pick-up","Gasoline and aviation turbine fuel",N,6,689.4,183437.7,141.92435
+"Customer pick-up","Gravel and crushed stone (excludes dolomite and slate)",N,19470,850544.6999999534,209381636.59999937,20484552.351400033
+"Customer pick-up",Machinery,N,866,520477.3000000005,3474551764.500002,201126.80804999996
+"Customer pick-up","Milled grain products and preparations, and bakery products",N,1,104.2,3412133.2,1799.5861
+"Customer pick-up","Milled grain products and preparations, and bakery products",Y,23,344.5999999999999,14367783.300000003,5254.5094500000005
+"Customer pick-up","Miscellaneous manufactured products",N,96,13858.199999999997,26466005.39999999,3080.2057999999993
+"Customer pick-up","Mixed freight",N,286,43271.500000000015,39137829.90000001,9518.847
+"Customer pick-up","Motorized and other vehicles (includes parts)",N,1038,267364.2999999998,1090302618.7999995,271412.3998
+"Customer pick-up","Non-metallic mineral products",N,322,52092.799999999996,95045665.70000005,896842.4860999989
+"Customer pick-up","Other chemical products and preparations, not elsewhere classified",N,128,38783.80000000001,130735662.49999999,143989.7927
+"Customer pick-up","Other chemical products and preparations, not elsewhere classified",Y,7,782.3,828899.4,426.1857
+"Customer pick-up","Other coal and petroleum products, not elsewhere classified",N,489,90018.5,284208343.39999986,314670.1336500002
+"Customer pick-up","Other coal and petroleum products, not elsewhere classified",Y,74,2271.7,23478386.5,36896.35895
+"Customer pick-up","Other non-metallic minerals, not elsewhere classified",N,6,1796.3000000000002,2537335.6,5995.71435
+"Customer pick-up","Other prepared foodstuffs and fats and oils",N,559,27640.89999999999,271754710.5000003,80165.32160000008
+"Customer pick-up","Other prepared foodstuffs and fats and oils",Y,275,6439.500000000001,90994737.89999998,103137.13165000011
+"Customer pick-up","Paper or paperboard articles",N,22,3271.8999999999996,18421522.700000003,6265.448150000001
+"Customer pick-up","Pharmaceutical products",N,25,7468.799999999998,13631245.599999998,216.3985
+"Customer pick-up","Pharmaceutical products",Y,21,9225.400000000001,179181724.29999995,7383.55415
+"Customer pick-up","Plastics and rubber",N,1672,119441.50000000009,343460816.1999996,37672.35855
+"Customer pick-up","Precision instruments and apparatus",N,35,7137.5,74033244.49999999,310.2484
+"Customer pick-up","Printed products",N,51,7353.900000000001,4236828.7,1117.1909999999998
+"Customer pick-up","Pulp, newsprint, paper, and paperboard",N,8,2264.7000000000003,5564041.600000001,1687.2998499999999
+"Customer pick-up","Textiles, leather, and articles of textiles or leather",N,72,91992.30000000003,46259100.8,3252.4349999999995
+"Customer pick-up","Transportation equipment, not elsewhere classified",N,2,1192.1,1384265.9000000001,18.69985
+"Customer pick-up","Waste and scrap",N,2,59.5,206425.3,345.34669999999994
+"Customer pick-up","Wood products",N,119,8797.7,35505315.599999994,49616.880199999985
+"For-hire truck","Aggregate of SCTG codes 10-14",N,1,1096.7,3457895.1,19849.72165
+"For-hire truck","Agricultural products (excludes animal feed, cereal grains, and forage products)",N,169,7470.700000000007,94986819.5,186564.00635
+"For-hire truck","Alcoholic beverages",N,3,184.4,2961662,3550.2389999999996
+"For-hire truck","Alcoholic beverages",Y,227,86410.59999999996,124567742.09999996,71091.9414
+"For-hire truck","Animal feed, eggs, honey, and other products of animal origin",N,2991,171517.49999999945,2530907323.5,3087522.7996500046
+"For-hire truck","Animal feed, eggs, honey, and other products of animal origin",Y,5,861.2,2127842.2,4167.964199999999
+"For-hire truck","Articles of base metal",N,9711,1149397.599999996,3726083452.9000025,960826.5273500015
+"For-hire truck","Base metal in primary or semi-finished forms and in finished basic shapes",N,12442,1174311.7999999998,6732666345.79999,2891697.461300007
+"For-hire truck","Basic chemicals",N,512,75291.89999999997,559087945.8999999,494894.2420500002
+"For-hire truck","Basic chemicals",Y,9,1034.5,1738230.3,13009.7285
+"For-hire truck","Cereal grains (includes seed)",N,85,9046.400000000001,74119857.2,229280.6533000001
+"For-hire truck","Electronic and other electrical equipment and components, and office equipment",N,15504,2300235.9999999665,8539803985.599975,364103.5221499977
+"For-hire truck",Fertilizers,N,198,5970.0000000000055,165474815.59999996,121061.87544999999
+"For-hire truck","Fuel oils",N,190,157598.7999999999,1138400788.5,1449549.00905
+"For-hire truck","Furniture, mattresses and mattress supports, lamps, lighting fittings, and illuminated signs",N,1674,412219.3,366236495.20000017,25053.386550000025
+"For-hire truck","Gasoline and aviation turbine fuel",N,1090,905879.4999999987,3347759344.600001,4425200.4229999995
+"For-hire truck","Gravel and crushed stone (excludes dolomite and slate)",N,5379,386483.7000000079,74803610.40000018,9234684.257549977
+"For-hire truck",Machinery,N,10178,3100209.499999965,8371801918.599985,744491.8347499976
+"For-hire truck","Meat, poultry, fish, seafood, and their preparations",Y,145,4149.100000000002,723676318.8999999,84659.06824999997
+"For-hire truck","Milled grain products and preparations, and bakery products",N,6,592.1,5606856.1,2356.2718
+"For-hire truck","Milled grain products and preparations, and bakery products",Y,1241,660960.9000000003,1587731571.4999986,217499.1024
+"For-hire truck","Miscellaneous manufactured products",N,7440,2283510.0000000014,2715162341.599987,884170.5633000036
+"For-hire truck","Mixed freight",N,2932,1429786.1000000017,2925516894.200001,694756.8201500006
+"For-hire truck","Mixed freight",Y,738,24417.500000000033,644835872.5000004,300196.5239999998
+"For-hire truck","Motorized and other vehicles (includes parts)",N,45801,29832641.099999893,17743657045.80007,3044265.147049984
+"For-hire truck","Non-metallic mineral products",N,5146,519633.20000000054,677039225.2000018,3181533.4104500036
+"For-hire truck","Other chemical products and preparations, not elsewhere classified",N,1630,1235329.700000002,2325531281.7000003,410403.4849000008
+"For-hire truck","Other chemical products and preparations, not elsewhere classified",Y,63,25689.6,67622147.10000001,15837.8069
+"For-hire truck","Other coal and petroleum products, not elsewhere classified",N,589,153133.19999999998,212888171.70000002,293375.3643000001
+"For-hire truck","Other coal and petroleum products, not elsewhere classified",Y,61,2236,32475203.900000002,53656.386699999995
+"For-hire truck","Other non-metallic minerals, not elsewhere classified",N,56,31083.20000000001,61849122.70000001,194398.38425
+"For-hire truck","Other prepared foodstuffs and fats and oils",N,7508,197825.19999999995,1256729946.3000004,785546.9724999984
+"For-hire truck","Other prepared foodstuffs and fats and oils",Y,5137,242140.19999999902,3902100176.699994,1743612.6303999985
+"For-hire truck","Paper or paperboard articles",N,1088,189497.0000000001,871502245.700001,598928.68325
+"For-hire truck","Pharmaceutical products",N,494,1168706.1999999995,669106545.3,42095.61649999998
+"For-hire truck","Pharmaceutical products",Y,462,187804.20000000004,351795243.9000003,13119.62949999999
+"For-hire truck","Plastics and rubber",N,8013,842194.2000000039,2499107863.3000073,403292.20510000247
+"For-hire truck","Precision instruments and apparatus",N,2756,323162.1999999978,1945965032.9999974,47718.317099999935
+"For-hire truck","Precision instruments and apparatus",Y,16,1022.0000000000001,46920079.3,75.99134999999998
+"For-hire truck","Printed products",N,14340,1960588.7000000044,710300403.2999998,181984.78895000092
+"For-hire truck","Pulp, newsprint, paper, and paperboard",N,1922,114421.49999999987,540686789.3000003,213819.07209999947
+"For-hire truck","Textiles, leather, and articles of textiles or leather",N,5487,2843763.99999999,734320454.0999988,45925.00244999921
+"For-hire truck","Tobacco products",N,415,56347.09999999996,33722660.10000001,8131.824499999997
+"For-hire truck","Transportation equipment, not elsewhere classified",N,19,2208.3999999999996,158048942.9,2238.0999499999994
+"For-hire truck","Waste and scrap",N,610,41292.39999999999,527904426.70000005,708090.3288499997
+"For-hire truck","Wood products",N,803,65575.80000000003,906317561.6999993,650927.8820499999
+Other,"Base metal in primary or semi-finished forms and in finished basic shapes",N,3,15,444530.5,248.5407
+Other,"Cereal grains (includes seed)",Y,1,11.3,58722506.6,248555.1277
+Other,"Electronic and other electrical equipment and components, and office equipment",N,1,13.3,65023.700000000004,5.3333
+Other,"Mixed freight",N,41,13868.199999999997,27487707.799999993,2359.1119999999996
+Other,"Motorized and other vehicles (includes parts)",N,3,519.6,35086018.8,2538.2574
+Other,"Plastics and rubber",N,2,50.300000000000004,955901.8,23.382649999999998
+Other,"Precision instruments and apparatus",N,4,108.1,715764.6000000001,13.707
+Other,"Waste and scrap",N,4,19.700000000000003,603822.1000000001,613.2947000000001
+Other,"Wood products",N,4,299.70000000000005,7689415.800000001,4951.948149999999
+Parcel/courier,"Aggregate of SCTG codes 10-14",N,1,99.9,69530.40000000001,1.2987
+Parcel/courier,"Agricultural products (excludes animal feed, cereal grains, and forage products)",N,1,206.4,1444.8,0.1032
+Parcel/courier,"Alcoholic beverages",N,1,35.4,2194.7999999999997,1.593
+Parcel/courier,"Alcoholic beverages",Y,23,811.4999999999999,15730.6,5.77195
+Parcel/courier,"Animal feed, eggs, honey, and other products of animal origin",N,2931,16916049.700000018,1089677430.6999998,276114.6866499998
+Parcel/courier,"Animal feed, eggs, honey, and other products of animal origin",Y,111,333529.80000000005,17575664.5,5351.389700000001
+Parcel/courier,"Articles of base metal",N,8233,3830947.899999981,2038758714.1999927,34497.06175000014
+Parcel/courier,"Base metal in primary or semi-finished forms and in finished basic shapes",N,108,121418.2,57943147.19999998,1739.7598
+Parcel/courier,"Basic chemicals",N,124,928815.0000000005,179681221.09999996,2698.616249999999
+Parcel/courier,"Electronic and other electrical equipment and components, and office equipment",N,20047,11620990.100000067,3600169050.199991,49097.866999999766
+Parcel/courier,Fertilizers,N,18,636.8000000000001,11164.9,4.90015
+Parcel/courier,"Furniture, mattresses and mattress supports, lamps, lighting fittings, and illuminated signs",N,1977,2524566.9999999967,178030021.19999957,16396.325549999998
+Parcel/courier,Machinery,N,4118,10816293.400000004,2183962640.900007,68517.87510000014
+Parcel/courier,"Meat, poultry, fish, seafood, and their preparations",Y,79,93639.9,3742931.1999999993,635.1938000000001
+Parcel/courier,"Milled grain products and preparations, and bakery products",N,58,54222.59999999999,1542152.7000000007,173.08169999999998
+Parcel/courier,"Milled grain products and preparations, and bakery products",Y,65,60412.899999999994,1326355.5999999999,128.42405000000005
+Parcel/courier,"Miscellaneous manufactured products",N,11767,40249794.8999998,3099125855.1999927,258193.0236000012
+Parcel/courier,"Miscellaneous manufactured products",Y,74,62560.2,1510706.7000000002,631.3598499999997
+Parcel/courier,"Mixed freight",N,16558,12101749.600000277,974555177.9999973,67889.14210000011
+Parcel/courier,"Mixed freight",Y,13,4735.200000000001,71081.6,41.3548
+Parcel/courier,"Motorized and other vehicles (includes parts)",N,12784,7484187.899999977,895284071.3999999,67425.63080000004
+Parcel/courier,"Non-metallic mineral products",N,6548,396507.9,23526120.200000014,2257.4433999999965
+Parcel/courier,"Other chemical products and preparations, not elsewhere classified",N,5189,8027599.100000006,506654278.30000025,29245.22535000008
+Parcel/courier,"Other chemical products and preparations, not elsewhere classified",Y,11,2041.9,212065.7,37.11045
+Parcel/courier,"Other coal and petroleum products, not elsewhere classified",N,128,163690.69999999998,2636482.4999999995,2717.1102499999993
+Parcel/courier,"Other coal and petroleum products, not elsewhere classified",Y,4,139.20000000000002,174,0.2081
+Parcel/courier,"Other non-metallic minerals, not elsewhere classified",N,4,766.0999999999999,36479.3,12.77445
+Parcel/courier,"Other prepared foodstuffs and fats and oils",N,9231,2605770.200000016,272252811.10000074,24682.179999999902
+Parcel/courier,"Other prepared foodstuffs and fats and oils",Y,2062,1792795.1999999983,104956226.80000012,16161.108750000021
+Parcel/courier,"Paper or paperboard articles",N,369,158367.20000000024,10545486.700000005,1467.3197000000007
+Parcel/courier,"Pharmaceutical products",N,8206,35501955.2,11196276914.099968,123458.31469999976
+Parcel/courier,"Pharmaceutical products",Y,801,3505587.0999999987,1974847841.199999,9991.633150000001
+Parcel/courier,"Plastics and rubber",N,3879,1295849.399999997,109406666.89999987,5721.051149999978
+Parcel/courier,"Precision instruments and apparatus",N,12203,2970179.799999941,1684794943.100002,8462.219550000102
+Parcel/courier,"Precision instruments and apparatus",Y,232,38307.10000000001,37634455.90000002,200.9102499999999
+Parcel/courier,"Printed products",N,40772,4868518.500000029,384121589.29999673,31996.266749999937
+Parcel/courier,"Printed products",Y,6,107,1759.5000000000002,0.06235
+Parcel/courier,"Pulp, newsprint, paper, and paperboard",N,21,13030.200000000003,474582.50000000006,213.55134999999999
+Parcel/courier,"Textiles, leather, and articles of textiles or leather",N,57874,119273862.00000192,7108197996.300024,198105.9164499995
+Parcel/courier,"Textiles, leather, and articles of textiles or leather",Y,1,17.9,1324.6,0.0179
+Parcel/courier,"Tobacco products",N,980,6022096.000000005,354931058.6999998,61245.29090000001
+Parcel/courier,"Tobacco products",Y,43,21434.6,658288.7999999999,227.31715000000005
+Parcel/courier,"Transportation equipment, not elsewhere classified",N,23,3625,9267262.099999998,76.0621
+Parcel/courier,"Wood products",N,36,3227.2999999999984,641916.8999999999,52.61735000000001
+Rail,"Agricultural products (excludes animal feed, cereal grains, and forage products)",N,2,36.4,36888157.2,80292.5089
+Rail,"Agricultural products (excludes animal feed, cereal grains, and forage products)",Y,3,32.400000000000006,17843747.6,34150.2099
+Rail,"Alcoholic beverages",N,2,121.19999999999999,11079132.6,9803.42595
+Rail,"Animal feed, eggs, honey, and other products of animal origin",N,68,5014.299999999997,99559247.10000002,477505.7406500001
+Rail,"Base metal in primary or semi-finished forms and in finished basic shapes",N,50,12036.899999999998,1332555525.5,1033973.0232999999
+Rail,"Cereal grains (includes seed)",N,1,28.4,10267679.2,287495.2874
+Rail,"Gasoline and aviation turbine fuel",N,33,2610.9999999999995,165864721.50000003,214375.95685
+Rail,"Gravel and crushed stone (excludes dolomite and slate)",N,79,2629.6000000000004,1817315.7,188379.05155
+Rail,"Miscellaneous manufactured products",N,2,29.5,7749274.2,1822.09395
+Rail,"Motorized and other vehicles (includes parts)",N,20,1965.8000000000002,150045406.3,315874.16375
+Rail,"Other chemical products and preparations, not elsewhere classified",N,2,229.60000000000002,89786231.30000001,219241.9868
+Rail,"Other prepared foodstuffs and fats and oils",Y,1,14.2,693925.6,848.5280999999999
+Rail,"Pharmaceutical products",N,4,372.59999999999997,18805970.799999997,24659.797049999997
+Rail,"Waste and scrap",N,111,5920.899999999999,197943421,484997.2312500002
+Rail,"Wood products",N,1,22.4,421612.8,1380.6575999999998
+Truck+Rail,"Agricultural products (excludes animal feed, cereal grains, and forage products)",N,3,43.6,105067930.1,231633.43349999998
+Truck+Rail,"Animal feed, eggs, honey, and other products of animal origin",N,565,68466.40000000002,2079365156.4999998,5157772.47315
+Truck+Rail,"Articles of base metal",N,7,540.3,7778833.9,37614.59085
+Truck+Rail,"Base metal in primary or semi-finished forms and in finished basic shapes",N,134,6039.799999999997,374952914.7,353682.97420000006
+Truck+Rail,"Basic chemicals",N,6,2486.8,4729877.9,84457.9677
+Truck+Rail,"Cereal grains (includes seed)",N,64,25663.199999999993,598336339.1999999,2607561.5154999997
+Truck+Rail,"Cereal grains (includes seed)",Y,15,162.4,137745411.3,540684.39625
+Truck+Rail,"Electronic and other electrical equipment and components, and office equipment",N,22,1013.8999999999997,721773331.5,91417.73615000003
+Truck+Rail,Fertilizers,N,1,333.3,39535046.1,25155.98415
+Truck+Rail,"Furniture, mattresses and mattress supports, lamps, lighting fittings, and illuminated signs",N,1,19.1,557280.7000000001,1060.7376000000002
+Truck+Rail,"Gasoline and aviation turbine fuel",N,133,38626.90000000001,968668979.8,1231591.6799499998
+Truck+Rail,Machinery,N,163,9030.599999999997,2289635981.8,201339.93065000005
+Truck+Rail,"Miscellaneous manufactured products",N,4,59.1,15508757.899999999,3512.3023
+Truck+Rail,"Mixed freight",N,2,368.09999999999997,19363720.5,22930.215399999997
+Truck+Rail,"Mixed freight",Y,9,3041.1,18243978.3,83494.15215
+Truck+Rail,"Motorized and other vehicles (includes parts)",N,31,954.3999999999997,8554683611.900002,688698.0826999998
+Truck+Rail,"Non-metallic mineral products",N,23,16802.5,170832070.7,1654924.14965
+Truck+Rail,"Other non-metallic minerals, not elsewhere classified",N,1,23.5,82109,2305.3265
+Truck+Rail,"Other prepared foodstuffs and fats and oils",N,1,76.4,1541675.6,8809.875
+Truck+Rail,"Other prepared foodstuffs and fats and oils",Y,5,66.39999999999999,4905806.9,1295.4433
+Truck+Rail,"Paper or paperboard articles",N,8,527.3,32621647.7,31667.5528
+Truck+Rail,"Plastics and rubber",N,2,68.5,48326.3,7.3121
+Truck+Rail,"Waste and scrap",N,9,326.8,14042033.2,24311.15075
+Truck+Rail,"Wood products",N,13,384.09999999999997,22546077.8,18615.077149999997
+Unknown,"Animal feed, eggs, honey, and other products of animal origin",N,2396,152829.09999999986,88929554.00000007,151047.49709999937
+Unknown,"Articles of base metal",N,1647,49619.69999999992,63022447.099999964,2104.551499999998
+Unknown,"Base metal in primary or semi-finished forms and in finished basic shapes",N,14,856.8999999999999,7259698.099999999,1513.6164000000003
+Unknown,"Basic chemicals",N,12,425.70000000000005,269385.9,170.30239999999998
+Unknown,"Cereal grains (includes seed)",N,36,2345.7999999999997,1876541.1999999995,5401.66125
+Unknown,"Electronic and other electrical equipment and components, and office equipment",N,1320,67217.60000000002,853888243.4000003,60044.23394999984
+Unknown,Fertilizers,N,1,56,101528,172.56400000000002
+Unknown,"Furniture, mattresses and mattress supports, lamps, lighting fittings, and illuminated signs",N,6037,1215333.7999999966,50304654.89999999,1884.9044999999976
+Unknown,Machinery,N,55,17049.7,392501236.9,30479.993999999995
+Unknown,"Meat, poultry, fish, seafood, and their preparations",Y,2,110.6,157934,22.182499999999997
+Unknown,"Milled grain products and preparations, and bakery products",N,378,24542.900000000012,13943541.799999997,26721.698900000007
+Unknown,"Miscellaneous manufactured products",N,181,48794.29999999996,9740623.499999998,9645.765999999998
+Unknown,"Mixed freight",N,336,60834.600000000006,24681324.699999996,2308.83365
+Unknown,"Motorized and other vehicles (includes parts)",N,80,260983.19999999998,29539854.299999997,9758.82685
+Unknown,"Non-metallic mineral products",N,33,5982.9,992623.3000000002,111.66885000000002
+Unknown,"Other chemical products and preparations, not elsewhere classified",N,189,12188.999999999993,2391810.4999999995,439.79835
+Unknown,"Other non-metallic minerals, not elsewhere classified",N,15,1003.3999999999999,295951.6,1632.3983
+Unknown,"Other prepared foodstuffs and fats and oils",N,1523,24824.900000000096,57254151.60000009,3951.437499999998
+Unknown,"Other prepared foodstuffs and fats and oils",Y,45,2501.7,603209.7999999999,670.6999500000001
+Unknown,"Pharmaceutical products",N,10,2771.5000000000005,10377201.2,94.20719999999999
+Unknown,"Plastics and rubber",N,3303,73519.1999999999,6263596.700000009,710.3324000000001
+Unknown,"Precision instruments and apparatus",N,35,1214.5,7419557.099999998,53.620650000000005
+Unknown,"Printed products",N,101,30815,1704640.8000000005,373.15734999999995
+Unknown,"Textiles, leather, and articles of textiles or leather",N,3297,242358.40000000203,44111549.699999966,996.2015499999901
+Unknown,"Wood products",N,6,456.09999999999997,1431783.5999999999,2881.9581
