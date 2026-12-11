@@ -50,3 +50,14 @@ All figures are weighted with `WGT_FACTOR`, cover shipments originating in the I
 - Freight passing through Indy hubs without originating here is not included.
 - One year (2022) only; no monthly or seasonal detail.
 - The public-use file adds noise to value and weight and caps very large values.
+
+## 7. Do temperature-controlled shipments travel farther? No, and they don't consistently travel shorter either.
+
+- Across all modes, Y's weighted median is 132 mi vs N's 338 mi. That gap is mostly mode mix: 82.8% of Y sample rows are company-owned local delivery (25 mi median).
+- Inside for-hire truck, the direction depends on weighting: weighted Y 244 vs N 320 mi; unweighted Y 334.5 vs N 247 mi. 
+- The Mann-Whitney U test (unweighted, one-sided "Y shorter") gives p = 1.0, with Y longer in 56.1% of pairs.
+- Implication: refrigerated and dry for-hire freight both move regional distances (~250–330 mi), so a reefer add-on can share the same regional network.
+
+## Limitation
+
+- Mann-Whitney ignores survey weights, so it describes the sample, not the population.

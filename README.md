@@ -89,13 +89,18 @@ Each query was checked against the overall totals ($175,468M and 94,623k tons; $
 - **For-hire trucks already move 42.8% of that temperature-controlled value**, mostly prepared foodstuffs. Company-owned trucks move a similar share but in about five times as many, smaller shipments.
 - **Temperature control does not by itself make freight more valuable.** Within the same commodity, value per ton is about the same with or without it (prepared foodstuffs: 0.97×). The overall gap comes from which commodities need it.
 - **Pharma is high-value but mostly a parcel business.** Most temperature-controlled pharma moves by parcel/courier, and pharma is not among the top 10 for-hire truck commodities.
-
+- **Temperature-controlled freight does not travel farther, and inside for-hire it isn't reliably shorter either.** Across all modes its weighted median distance is 132 mi vs 338 mi, but that gap is mostly mode mix: local company-owned delivery dominates the temperature-controlled sample. Inside for-hire truck, the weighted medians are 244 vs 320 mi; unweighted, the order flips (334.5 vs 247 mi), and a Mann-Whitney U test finds no evidence it is shorter (p = 1.0). Both are regional freight.
 ---
 
 ## 5. Recommendations
 
-*TBD*
+**1. Core: invest in for-hire regional trucking.**
+For-hire truck is the largest mode Indy businesses actually hire out: 46.01% of outbound value ($80,735.11M) and 41.37% of tons, on just 12.09% of shipments (Q1). The demand is concentrated: seven commodities rank top 10 by both value and tons, led by vehicles and parts, base metals and food, and together make up $42,812.39M, about 53% of for-hire value (Q2). The typical for-hire shipment travels about 320 miles (weighted median, stats notebook), so a regional, one-day-drive network fits the market. Company-owned trucks and customer pick-up are shippers' own fleets, so they are not the target.
 
+**2. Add-on: refrigerated (reefer) capacity aimed at food.**
+Temperature-controlled freight is 9.97% of outbound value ($17,488.96M) (Q3). Prepared foodstuffs make up 34.32% of it (Q6), and the largest single slice is for-hire × food: $3,902.10M across ~242,140 shipments, about $16,100 per shipment, or 22.31% of all temperature-controlled value (Q4). Inside for-hire, refrigerated and dry freight both move regional distances (weighted medians 244 vs 320 mi), so reefers can share the core network rather than needing a separate long-haul operation (stats notebook).
+
+*These recommendations show where demand is. They are not a full business case: see Limitations (no rates, costs or competitors).*
 ---
 
 ## 6. Dashboard
@@ -113,6 +118,7 @@ Each query was checked against the overall totals ($175,468M and 94,623k tons; $
 - **Sample, not census.** The PUMS is a sample of usable shipments, so results depend on correct use of `WGT_FACTOR`.
 - **Mode coding.** Express packages are coded as "Parcel, USPS or courier", not "Air", and freight passing *through* the Indianapolis FedEx hub is not Indy-origin, so air's share reflects dedicated air freight booked by Indy businesses only.
 - **Origin-based.** Only shipments that *start* at Indy establishments are covered, not freight passing through.
+- **Unweighted significance test.** The Mann-Whitney U test ignores survey weights, so it describes the sample, not the population; weighted medians carry the business numbers.
 - *Additional limitations found during cleaning: TBD*
 
 ---
