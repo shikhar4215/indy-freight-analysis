@@ -48,7 +48,7 @@ Question → Data → Cleaning (pandas/NumPy) → Analysis (SQL + pandas) → St
 | Profile | Checked missing values, hidden missing codes, distributions (strong right skew) and outliers; investigated extreme rows before deciding anything | `notebooks/02_profiling.ipynb` |
 | Clean | Decoded mode and commodity codes, added short tons, flagged one suspect row; four documented decisions (below) | `notebooks/03_cleaning.ipynb` |
 | Load to MySQL | Loaded cleaned data and an SCTG lookup table with pandas `to_sql`; row counts reconciled (569,727 and 51) | `notebooks/04_load_to_mysql.ipynb` |
-| SQL analysis | Weighted totals by mode, commodity and temperature control | `sql/` |
+| SQL analysis | Eight weighted queries by mode, commodity and temperature control; every total reconciled back to the overall figures (see table below) | `sql/` |
 | Statistics | *TBD* | `notebooks/05_statistics.ipynb` |
 | Dashboard | *TBD* | `dashboard/` |
 
@@ -63,11 +63,32 @@ Question → Data → Cleaning (pandas/NumPy) → Analysis (SQL + pandas) → St
 | 3 | One rail cereal-grain shipment at ~$36/ton, about 6–7× below comparable grain rows | Kept and flagged (`FLAG_SUSPECT`) | No evidence of error; deleting data because it looks odd is not defensible |
 | 4 | Aggregated commodity code 10-14 (60 rows) | Kept, labelled "Aggregate of SCTG codes 10-14" | Preserves complete totals; no fully suppressed commodity codes (00) in the Indy data |
 
+### SQL queries
+
+| Query | Question it answers |
+|---|---|
+| `01_freight_by_mode.sql` | How much freight (value, tons, shipments) leaves Indy by each mode? |
+| `02_forhire_top_commodities.sql` | Which commodities do for-hire trucks carry, ranked by value and by tons? |
+| `03_temp_control_share.sql` | What share of freight needs temperature control, and what is it worth per ton and per shipment? |
+| `04_temp_by_mode_commodity.sql` | Which mode × commodity segments make up temperature-controlled freight? |
+| `05_temp_by_mode.sql` | Which modes carry temperature-controlled freight? |
+| `06_temp_by_commodity.sql` | Which commodities make up temperature-controlled freight? |
+| `07_value_per_ton_commodity_temp.sql` | Within the same commodity, is temperature-controlled freight worth more per ton? |
+| `08_base_mode_commodity_temp.sql` | Base table (mode × commodity × temperature flag) for the Power BI dashboard |
+
+Each query was checked against the overall totals ($175,468M and 94,623k tons; $17,488.96M temperature-controlled) before being used.
+
 ---
 
 ## 4. Key findings
 
-*TBD. Every number here will link to the query or notebook cell that produced it.*
+*Preliminary (SQL phase complete; statistics and dashboard in progress).* The full list, with the query behind every number, is in [`docs/findings.md`](docs/findings.md).
+
+- **For-hire trucking is the largest market by value and weight.** It carries 46.0% of outbound value and 41.4% of tons, though only 12.1% of shipments. Parcel/courier leads by shipment count (65.3%) but carries just 1.4% of tons.
+- **Temperature-controlled freight is a real but smaller segment:** 9.97% of value ($17.5B) and 7.35% of tons.
+- **For-hire trucks already move 42.8% of that temperature-controlled value**, mostly prepared foodstuffs. Company-owned trucks move a similar share but in about five times as many, smaller shipments.
+- **Temperature control does not by itself make freight more valuable.** Within the same commodity, value per ton is about the same with or without it (prepared foodstuffs: 0.97×). The overall gap comes from which commodities need it.
+- **Pharma is high-value but mostly a parcel business.** Most temperature-controlled pharma moves by parcel/courier, and pharma is not among the top 10 for-hire truck commodities.
 
 ---
 
@@ -86,6 +107,7 @@ Question → Data → Cleaning (pandas/NumPy) → Analysis (SQL + pandas) → St
 ## 7. Limitations
 
 - **Demand only.** The data shows what ships, not shipping costs, rates, competitors or capacity. Recommendations reflect where demand is, not a full investment business case.
+- **Value of goods, not revenue.** `SHIPMT_VALUE` is what the cargo is worth, not what a carrier is paid to move it.
 - **Single year, no seasonality.** The 2022 PUMS has no month or quarter field.
 - **Privacy protections.** Census added noise to shipment value and weight, capped values at $30,000,000, and collapsed some origins and commodities to protect respondents. PUMS-based totals may differ from official published CFS estimates.
 - **Sample, not census.** The PUMS is a sample of usable shipments, so results depend on correct use of `WGT_FACTOR`.
@@ -111,7 +133,9 @@ Question → Data → Cleaning (pandas/NumPy) → Analysis (SQL + pandas) → St
 │   ├── raw/            # downloaded files (git-ignored)
 │   └── processed/      # Indy subset & cleaned data (git-ignored if large)
 ├── notebooks/          # numbered Jupyter notebooks
-├── sql/                # commented SQL queries
+├── sql/                # commented SQL queries (01–08)
+├── docs/               # findings log: every claim with its number and source query
+├── results/            # exported query outputs (e.g. Power BI base table)
 ├── dashboard/          # Power BI .pbix file
 ├── images/             # charts and dashboard screenshots for this README
 ├── requirements.txt
