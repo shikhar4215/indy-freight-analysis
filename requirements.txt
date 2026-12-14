@@ -7,3 +7,4 @@ openpyxl
 jupyter
 sqlalchemy
 pymysql
+cryptography
