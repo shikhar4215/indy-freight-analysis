@@ -1,8 +1,10 @@
 # Where Should Indy Invest? Outbound Freight Analysis for Indianapolis (2022)
 
-> **Status:** 🚧 In progress (December 2026). Sections marked *TBD* get filled in as the analysis is completed.
+> **Status:** Analysis, statistics and dashboard complete (December 2026).
 
 **Tools:** Python (pandas, NumPy, SciPy) · SQL (MySQL) · Power BI
+
+**TL;DR:** An Indianapolis logistics company should invest in **for-hire regional trucking**, the largest hired-out market leaving Indy (46.01% of outbound freight value, 41.37% of tons). The best add-on is **refrigerated capacity for food**: for-hire temperature-controlled food is a $3,902.10M segment, the single largest slice of temperature-controlled freight, and it moves the same regional distances as dry freight.
 
 ---
 
@@ -49,8 +51,8 @@ Question → Data → Cleaning (pandas/NumPy) → Analysis (SQL + pandas) → St
 | Clean | Decoded mode and commodity codes, added short tons, flagged one suspect row; four documented decisions (below) | `notebooks/03_cleaning.ipynb` |
 | Load to MySQL | Loaded cleaned data and an SCTG lookup table with pandas `to_sql`; row counts reconciled (569,727 and 51) | `notebooks/04_load_to_mysql.ipynb` |
 | SQL analysis | Eight weighted queries by mode, commodity and temperature control; every total reconciled back to the overall figures (see table below) | `sql/` |
-| Statistics | *TBD* | `notebooks/05_statistics.ipynb` |
-| Dashboard | *TBD* | `dashboard/` |
+| Statistics | Compared shipment distance for temperature-controlled vs other freight with survey-weighted medians, then repeated the comparison inside for-hire truck only (to remove mode mix) with a Mann-Whitney U test | `notebooks/05_statistics.ipynb` |
+| Dashboard | One-page Power BI report built from the query 08 base table: KPI rail with a mode selector, four panels, a Value/Tons switch and a phone layout | `dashboard/` |
 
 **A note on weights:** each PUMS record represents many real shipments. All totals are weighted, e.g. total value = Σ(`WGT_FACTOR` × `SHIPMT_VALUE`), following the method in the User's Guide. Tons are US short tons (2,000 lb).
 
@@ -82,14 +84,15 @@ Each query was checked against the overall totals ($175,468M and 94,623k tons; $
 
 ## 4. Key findings
 
-*Preliminary (SQL phase complete; statistics and dashboard in progress).* The full list, with the query behind every number, is in [`docs/findings.md`](docs/findings.md).
+The full list, with the query or notebook behind every number, is in [`docs/findings.md`](docs/findings.md).
 
-- **For-hire trucking is the largest market by value and weight.** It carries 46.0% of outbound value and 41.4% of tons, though only 12.1% of shipments. Parcel/courier leads by shipment count (65.3%) but carries just 1.4% of tons.
+- **For-hire trucking is the largest market by value and weight.** It carries 46.01% of outbound value and 41.37% of tons, though only 12.09% of shipments. Parcel/courier leads by shipment count (65.33%) but carries just 1.44% of tons.
 - **Temperature-controlled freight is a real but smaller segment:** 9.97% of value ($17.5B) and 7.35% of tons.
 - **For-hire trucks already move 42.8% of that temperature-controlled value**, mostly prepared foodstuffs. Company-owned trucks move a similar share but in about five times as many, smaller shipments.
 - **Temperature control does not by itself make freight more valuable.** Within the same commodity, value per ton is about the same with or without it (prepared foodstuffs: 0.97×). The overall gap comes from which commodities need it.
 - **Pharma is high-value but mostly a parcel business.** Most temperature-controlled pharma moves by parcel/courier, and pharma is not among the top 10 for-hire truck commodities.
 - **Temperature-controlled freight does not travel farther, and inside for-hire it isn't reliably shorter either.** Across all modes its weighted median distance is 132 mi vs 338 mi, but that gap is mostly mode mix: local company-owned delivery dominates the temperature-controlled sample. Inside for-hire truck, the weighted medians are 244 vs 320 mi; unweighted, the order flips (334.5 vs 247 mi), and a Mann-Whitney U test finds no evidence it is shorter (p = 1.0). Both are regional freight.
+
 ---
 
 ## 5. Recommendations
@@ -101,11 +104,52 @@ For-hire truck is the largest mode Indy businesses actually hire out: 46.01% of 
 Temperature-controlled freight is 9.97% of outbound value ($17,488.96M) (Q3). Prepared foodstuffs make up 34.32% of it (Q6), and the largest single slice is for-hire × food: $3,902.10M across ~242,140 shipments, about $16,100 per shipment, or 22.31% of all temperature-controlled value (Q4). Inside for-hire, refrigerated and dry freight both move regional distances (weighted medians 244 vs 320 mi), so reefers can share the core network rather than needing a separate long-haul operation (stats notebook).
 
 *These recommendations show where demand is. They are not a full business case: see Limitations (no rates, costs or competitors).*
+
 ---
 
 ## 6. Dashboard
 
-*TBD (screenshot + link to `.pbix`)*
+![Power BI dashboard](images/dashboard.png)
+
+**File:** [`dashboard/indy_freight.pbix`](dashboard/indy_freight.pbix) (open with the free Power BI Desktop for Windows). Data comes from `results/08_base.csv`, the output of `08_base_mode_commodity_temp.sql`.
+
+**What's on the page**
+
+| Area | What it shows | Ties to |
+|---|---|---|
+| Side rail | KPI cards: $175.47B outbound value, 94.62M tons, 449.83M estimated shipments, 9.97% temperature-controlled value. Below them, a mode selector that filters the KPIs and highlights the chosen mode in the panels (default: For-hire truck) | Q1, Q3 |
+| Panel 1 | Share of outbound freight by mode, with a **Value / Tons** switch and a title that updates with it (for-hire: 46.01% of value, 41.37% of tons) | Q1 |
+| Panel 2 | Share of temperature-controlled value by mode (for-hire 42.80%, company-owned 41.72%) | Q5 |
+| Panel 3 | Top for-hire commodities by value (vehicles and parts lead at $17,743.66M) | Q2 |
+| Panel 4 | Temperature-controlled ÷ other value per ton, by commodity, against a 1× line. Prepared foodstuffs (0.97×) is highlighted as the reefer target | Q7 |
+
+**Design choices**
+
+- Built with native Power BI visuals only (no third-party add-ins), so the file opens anywhere.
+- One accent colour: blue marks the selected mode or the commodity the recommendation is about; everything else is grey.
+- Each table row is an icon, label and rounded bar drawn by a DAX measure that returns an SVG image, so all four panels share one style.
+- Shares are calculated against the full total (`ALL`), so selecting a mode highlights it without changing the other percentages.
+- A separate mobile layout stacks the rail and panels for phone viewing.
+
+Every number on the dashboard was checked against the matching SQL query output before publishing.
+
+### What the dashboard shows
+
+1. **For-hire truck leads on both value and weight.** Switching panel 1 from Value to Tons keeps for-hire on top (46.01% → 41.37%). No other mode leads on both.
+2. **The Tons view shows where the heavy, cheap freight is.** Customer pick-up jumps from 5.18% of value to 25.14% of tons, and truck+rail from 9.22% to 13.85%. Parcel goes the other way: 21.72% of value but 1.44% of tons.
+3. **Rail and air are small.** Selecting Rail on the side rail drops outbound value to $2.14B (1.22% of the total). Air is 0.18% of value, because express packages are coded as parcel.
+4. **Refrigerated freight is split almost evenly between hired and own trucks.** In panel 2, for-hire trucks carry 42.80% of temperature-controlled value and company-owned trucks 41.72%.
+5. **For-hire demand leans on a few industries.** In panel 3, vehicles and parts ($17,743.66M) are about twice the next commodity, electronics ($8,539.8M), and make up 22.0% of for-hire value.
+6. **Temperature control doesn't make freight worth more.** In panel 4, prepared foodstuffs sit at 0.97×, right on the 1× line. The commodities far above it (up to 4.92×) are small niches.
+
+### Suggestions
+
+- **Invest in trucks, not rail or air.** For-hire regional trucking is the market (see §5). Rail and air together are under 1.5% of outbound value.
+- **Win automotive shippers first, then diversify.** Vehicles and parts are the anchor customers. Base metals, food, machinery and electronics spread the risk of depending on one industry.
+- **Sell refrigerated capacity to food shippers, and pitch the company-owned fleets.** Company-owned trucks move nearly as much refrigerated value as for-hire. Some of those shippers may outsource if offered reliable reefer service. *(This is an inference: the data shows the volume, not the shippers' willingness to switch.)*
+- **Price reefer service on the cost of keeping goods cold, not on cargo value.** Panel 4 shows refrigerated food is worth about the same per ton as other food, so the premium has to come from the service.
+- **Leave pharma to parcel partners.** Most temperature-controlled pharma moves by parcel, so it is a courier market, not a trucking one.
+- **Keep truck+rail on the watch list.** It carries 13.85% of tons, which makes it a later option for heavy, long-distance loads, not a first investment.
 
 ---
 
@@ -116,10 +160,17 @@ Temperature-controlled freight is 9.97% of outbound value ($17,488.96M) (Q3). Pr
 - **Single year, no seasonality.** The 2022 PUMS has no month or quarter field.
 - **Privacy protections.** Census added noise to shipment value and weight, capped values at $30,000,000, and collapsed some origins and commodities to protect respondents. PUMS-based totals may differ from official published CFS estimates.
 - **Sample, not census.** The PUMS is a sample of usable shipments, so results depend on correct use of `WGT_FACTOR`.
+- **Unweighted significance test.** The Mann-Whitney U test ignores survey weights, so it describes the sample, not the population; weighted medians carry the business numbers.
 - **Mode coding.** Express packages are coded as "Parcel, USPS or courier", not "Air", and freight passing *through* the Indianapolis FedEx hub is not Indy-origin, so air's share reflects dedicated air freight booked by Indy businesses only.
 - **Origin-based.** Only shipments that *start* at Indy establishments are covered, not freight passing through.
-- **Unweighted significance test.** The Mann-Whitney U test ignores survey weights, so it describes the sample, not the population; weighted medians carry the business numbers.
-- *Additional limitations found during cleaning: TBD*
+- **Unknown mode kept.** 21,052 sampled shipments (3.7% of rows, 0.95% of value) have no recorded mode. They stay in the totals, so mode shares are slight lower bounds.
+- **Small commodities hidden in the ratio view.** The value-per-ton comparison (Q7, dashboard panel 4) only shows commodities with at least $50M of both temperature-controlled and other freight, so ratios aren't driven by a handful of shipments.
+
+### What I'd do next
+
+- Add carrier rates and operating costs per mile to turn demand into a revenue and margin estimate.
+- Look at destinations (which states and metros Indy freight goes to) to plan specific lanes and terminal locations.
+- Compare with the 2017 CFS to see which segments are growing.
 
 ---
 
@@ -129,6 +180,8 @@ Temperature-controlled freight is 9.97% of outbound value ($17,488.96M) (Q3). Pr
 2. Create the environment: `python -m venv .venv`, activate it, then `pip install -r requirements.txt`.
 3. Create a MySQL database named `indy_freight`.
 4. Run the notebooks in order (`01_` → `04_`), then the queries in `sql/`.
+5. Export the output of `08_base_mode_commodity_temp.sql` to `results/08_base.csv`, then run `notebooks/05_statistics.ipynb`.
+6. Open `dashboard/indy_freight.pbix` in Power BI Desktop. If your CSV path is different, update it under **Transform data → Data source settings**, then **Refresh**.
 
 ---
 
